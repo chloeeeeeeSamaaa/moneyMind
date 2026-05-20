@@ -1,0 +1,90 @@
+name: money_mind
+description: "MoneyMind – Journal & Financial Goal Tracker"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Firebase ─────────────────────────────────────────────────────────────
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.2
+  google_sign_in: ^6.2.1
+  # ── Notifications ─────────────────────────────────────────────────────────
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  permission_handler: ^11.3.1
+  # ── State Management ──────────────────────────────────────────────────────
+  provider: ^6.1.2
+  # Under dependencies, add:
+  android_alarm_manager_plus: ^4.0.3
+  # ── UI & Utilities ────────────────────────────────────────────────────────
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  fluttertoast: ^8.2.8
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+  
+  # ── Charts ────────────────────────────────────────────────────────────────
+  fl_chart: ^0.69.0
+
+  # ── Storage ───────────────────────────────────────────────────────────────
+  shared_preferences: ^2.3.2
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  # ── Offline-First (Hive local database) ──────────────────────────────────────
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # ── Animations ────────────────────────────────────────────────────────────
+  shimmer: ^3.0.0
+  lottie: ^3.1.2
+
+  # ── Calendar ──────────────────────────────────────────────────────────────
+  table_calendar: ^3.1.2
+
+  # ── Connectivity ──────────────────────────────────────────────────────────
+  connectivity_plus: ^6.0.5
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1   # ✅ correct place — dev_dependencies
+
+# ✅ ROOT LEVEL — not inside flutter:
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 23
+  adaptive_icon_background: "#6C5CE7"
+  adaptive_icon_foreground: "assets/images/logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/
+    - assets/images/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700

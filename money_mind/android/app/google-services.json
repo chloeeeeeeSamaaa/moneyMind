@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "749681907903",
+    "project_id": "moneymind-ae856",
+    "storage_bucket": "moneymind-ae856.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749681907903:android:76c4e75e523f21aa108e0a",
+        "android_client_info": {
+          "package_name": "com.example.money_mind"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD59LT4okFxcGv7wmE_wizC7kcaIKEJlQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\Hayian\\\\Documents\\\\Flutter\\\\MoneyMind\\\\money_mind\\\\lib\\\\screens\\\\bills\")"
+    ]
+  }
+}
